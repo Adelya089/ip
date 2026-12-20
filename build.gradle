@@ -41,7 +41,6 @@ dependencies {
 }
 tasks.named('test') { useJUnitPlatform() }
 
-// ЛР №4: dev по умолчанию; -Pprod выбирает PostgreSQL.
 def activeProfile = project.hasProperty('prod') ? 'prod' : 'dev'
 tasks.named('bootRun') {
     args '--spring.profiles.active=' + activeProfile
